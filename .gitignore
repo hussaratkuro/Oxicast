@@ -1,0 +1,26 @@
+# Only the app's own files go to git; everything else in this folder
+# stays local.
+/*
+!/.gitignore
+!/Cargo.lock
+!/Cargo.toml
+!/LICENSE
+!/README.md
+!/install-local.sh
+!/oxicast.png
+!/src/
+
+# No screenshots or pictures other than the app icon.
+shots/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.bmp
+!/oxicast.png
+
+# Notes and descriptions stay local.
+*.md
