@@ -1,4 +1,6 @@
 // Oxicast: a small egui front end for the `catt` command line tool.
+mod sysfont;
+
 use eframe::egui;
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
@@ -44,7 +46,10 @@ fn main() -> eframe::Result {
             b.with_activate_ignoring_other_apps(false);
         }));
     }
-    eframe::run_native("Oxicast", options, Box::new(move |_cc| Ok(Box::new(App::new(shot)))))
+    eframe::run_native("Oxicast", options, Box::new(move |cc| {
+        sysfont::install(&cc.egui_ctx, eframe::egui::FontDefinitions::default());
+        Ok(Box::new(App::new(shot)))
+    }))
 }
 
 #[derive(Default, Clone)]
