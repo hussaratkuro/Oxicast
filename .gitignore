@@ -5,12 +5,13 @@
 !/Cargo.lock
 !/Cargo.toml
 !/LICENSE
-!/README.md
 !/install-local.sh
 !/oxicast.png
 !/src/
 
-# No screenshots or pictures other than the app icon.
+# No tests, screenshots or pictures other than the app icon.
+tests/
+test/
 shots/
 screenshots/
 *.png
